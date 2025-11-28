@@ -1,0 +1,25 @@
+{
+	"loginWithValidCredentialUsingJSON" : {
+	"username":"Admin",
+	"password": "admin123"
+	},
+	"loginWithInvalidCredentialUsingJSON": {
+	"username":"admin232",
+	"password":"admigndfd",	
+	"invalidMsg":"Invalid credentials",
+	"assertionFailedMsg": "Invalid Credential message validation: " 
+	},
+	"addNewUserInAdminUsingJSON": {
+	"employee": "Ranga  Akunuri",
+	"username": "AdminAdaon",
+	"password": "admin12345",
+	"confirmPwd":"admin12345"
+	},
+	"addNewUserInAdminUsingJSONAndPageObject": {
+	"employee": "Ranga  Akunuri",
+	"username": "Admin",
+	"password": "admin123",
+	"pwd":"Ranga0987",
+	"confirmPwd":"Ranga0987"
+	}
+}
